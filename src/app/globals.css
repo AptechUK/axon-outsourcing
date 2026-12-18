@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* ===== Official Axon Brand Palette (sampled from public/brand/axon-logo.png) ===== */
+  --color-axon-blue: #0074b9;
+  --color-axon-blue-dark: #005b92;
+  --color-axon-blue-soft: #e8f3fa;
+  --color-axon-green: #00a658;
+  --color-axon-green-dark: #007a40;
+  --color-axon-green-soft: #e7f6ee;
+  --color-axon-yellow: #fbe016;
+  --color-axon-yellow-deep: #d1b600;
+
+  /* ===== Corporate Neutrals & Surfaces ===== */
+  --color-navy-950: #071220;
+  --color-navy-900: #0b1a2e;
+  --color-navy-800: #132844;
+  --color-navy-700: #1f3b5c;
+  --color-ink: #161817;
+  --color-body: #475467;
+  --color-muted: #5d6a7d;
+  --color-line: #e2e7ef;
+  --color-line-strong: #cdd5e2;
+  --color-surface: #f5f7fa;
+  --color-surface-warm: #f8f9fb;
+  --color-white: #ffffff;
+
+  /* ===== Typography ===== */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ===== Base Reset & Accessibility Defaults ===== */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+/* High-visibility keyboard focus indicator (WCAG 2.2 AA) */
+:focus-visible {
+  outline: 2px solid var(--color-axon-blue);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* Subtle architectural grid motif inspired by accounting ledgers */
+.bg-ledger-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-ledger-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(11, 26, 46, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 26, 46, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle entrance keyframe used with restraint */
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-rise {
+  animation: fadeRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Official brand accent hairline rule */
+.axon-accent-bar {
+  background: linear-gradient(
+    90deg,
+    #00a658 0%,
+    #00a658 34%,
+    #0074b9 34%,
+    #0074b9 68%,
+    #fbe016 68%,
+    #fbe016 100%
+  );
+}
