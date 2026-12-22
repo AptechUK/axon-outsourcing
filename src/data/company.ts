@@ -76,9 +76,9 @@ export const WORKFLOW_STAGES: WorkflowStage[] = [
 ];
 
 /**
- * Leadership roster compiled strictly from supplied mockup & public UK/IE pages.
- * Photos, exact spelling ("Rohit" vs "Rohith"), credentials, bios and LinkedIn URLs
- * MUST be confirmed by management prior to launch.
+ * Leadership profiles and portrait assets supplied for this website update.
+ * Credentials are intentionally left blank where no confirmed post-nominals
+ * were provided; profile links point to the supplied LinkedIn URLs.
  */
 export const LEADERSHIP_PROFILES: LeaderProfile[] = [
   {
@@ -95,7 +95,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     linkedInUrl: "https://www.linkedin.com/in/rohith-garg-288b095/",
     photoPath: "/images/rohith-garg.webp",
     status: "pending-approval",
-    verificationNote: "Leadership profile supplied for publication; credentials and biography remain subject to management approval.",
+    verificationNote: "Portrait and LinkedIn profile URL supplied. No unprovided credentials are displayed; role and biography wording should be checked by the organisation."
   },
   {
     id: "geetika-garg",
@@ -111,7 +111,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     linkedInUrl: "https://www.linkedin.com/in/geettika-gargg-272599184/",
     photoPath: "/images/geetika-garg.webp",
     status: "pending-approval",
-    verificationNote: "Leadership profile supplied for publication; credentials and biography remain subject to management approval.",
+    verificationNote: "Portrait and LinkedIn profile URL supplied. No unprovided credentials are displayed; role and biography wording should be checked by the organisation."
   },
 ];
 

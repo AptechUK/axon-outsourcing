@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -5,6 +6,7 @@ import {
   FileCheck2,
   Globe2,
   KeyRound,
+  Linkedin,
   Lock,
   MonitorCheck,
   ShieldCheck,
@@ -484,7 +486,7 @@ export default function HomePage() {
         </Container>
       </section>
 
-      {/* 10. Leadership Introduction (Photo placeholders marked cleanly) */}
+      {/* 10. Leadership profiles */}
       <section className="py-20 sm:py-24">
         <Container>
           <SectionHeading
@@ -501,12 +503,20 @@ export default function HomePage() {
                 className="flex flex-col rounded-[6px] border border-line bg-surface-warm p-7"
               >
                 <div className="flex items-center gap-4">
-                  {/* Drop-in slot for approved portrait (public/images/leadership/) */}
-                  <div
-                    className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-line-strong bg-white text-navy-900"
-                    aria-hidden="true"
-                  >
-                    <UserRound className="h-7 w-7 text-axon-blue" strokeWidth={1.6} />
+                  <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border border-line-strong bg-white">
+                    {leader.photoPath ? (
+                      <Image
+                        src={leader.photoPath}
+                        alt={`${leader.name} — ${leader.role}`}
+                        fill
+                        sizes="80px"
+                        className="object-cover"
+                      />
+                    ) : (
+                      <div className="flex h-full w-full items-center justify-center text-axon-blue" aria-hidden="true">
+                        <UserRound className="h-7 w-7" strokeWidth={1.6} />
+                      </div>
+                    )}
                   </div>
                   <div>
                     <h3 className="font-display text-lg font-bold text-navy-900">
@@ -515,16 +525,26 @@ export default function HomePage() {
                     <p className="text-[13px] font-semibold text-axon-blue">
                       {leader.role}
                     </p>
-                    <p className="text-xs text-muted">
-                      {leader.status === "pending-approval"
-                        ? "Credentials verified on management sign-off"
-                        : leader.credentials}
-                    </p>
+                    {leader.credentials ? (
+                      <p className="text-xs text-muted">{leader.credentials}</p>
+                    ) : null}
                   </div>
                 </div>
                 <p className="mt-5 text-[14.5px] leading-relaxed text-body">
                   {leader.bio}
                 </p>
+                {leader.linkedInUrl ? (
+                  <a
+                    href={leader.linkedInUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${leader.name} on LinkedIn`}
+                    className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-axon-blue transition-colors hover:text-axon-green-dark"
+                  >
+                    <Linkedin className="h-4 w-4" aria-hidden="true" />
+                    LinkedIn profile
+                  </a>
+                ) : null}
                 <ul className="mt-5 flex flex-wrap gap-2">
                   {leader.focusAreas.map((area) => (
                     <li
@@ -541,8 +561,8 @@ export default function HomePage() {
 
           {SITE_CONFIG.publishFlags.showVerificationNotesInDev ? (
             <p className="mx-auto mt-6 max-w-2xl text-center text-xs text-muted">
-              Note for review: Approved leadership portraits, exact spellings, post-nominals,
-              client references and verified operational metrics are tracked in{" "}
+              Note for review: Leadership portraits and profile links are included. Unverified
+              credentials, client references and operational metrics remain tracked in{" "}
               <code className="rounded bg-surface px-1.5 py-0.5 font-mono text-[11px]">
                 CONTENT_VERIFICATION.md
               </code>
