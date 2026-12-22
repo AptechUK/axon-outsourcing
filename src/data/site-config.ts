@@ -20,7 +20,8 @@ export const SITE_CONFIG = {
     "United States",
     "Canada",
     "Australia",
-    "India",
+    "Europe",
+    "Middle East",
   ],
   brand: {
     logoPath: "/brand/axon-logo.png",
@@ -43,8 +44,8 @@ export const SITE_CONFIG = {
      * PENDING APPROVAL: Confirm the single canonical global email and
      * telephone number to feature across axonoutsourcing.com.
      */
-    globalEmail: "info@axonoutsourcing.ie", // Observed publicly on IE site; mockup suggested hello@axonoutsourcing.com
-    globalEmailPlaceholder: "[Confirm canonical email: hello@ / info@axonoutsourcing.com]",
+    globalEmail: "info@axonoutsourcing.com",
+    globalEmailPlaceholder: "",
     responseTimePromise: "We aim to respond to all business enquiries within one working day.",
     bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL ?? "",
     socialLinks: {
@@ -379,9 +380,15 @@ export const MARKETS_OVERVIEW = [
     focus: "Remote bookkeeping, cloud accounting support and scalable practice capacity.",
   },
   {
-    code: "IN",
-    name: "India",
-    role: "Delivery Operations & Client Support",
-    focus: "Dedicated production centres led by qualified accounting professionals.",
+    code: "EU",
+    name: "Europe",
+    role: "International Client Market",
+    focus: "Accounting and finance outsourcing support for practices and businesses across European markets.",
+  },
+  {
+    code: "ME",
+    name: "Middle East",
+    role: "International Client Market",
+    focus: "Outsourced accounting and finance support for businesses and professional practices across the Middle East.",
   },
 ];

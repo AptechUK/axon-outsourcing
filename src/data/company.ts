@@ -83,33 +83,35 @@ export const WORKFLOW_STAGES: WorkflowStage[] = [
 export const LEADERSHIP_PROFILES: LeaderProfile[] = [
   {
     id: "rohit-garg",
-    name: "Rohit Garg",
-    credentials: "FCA, FIPA, CPA — [Confirm exact post-nominals]",
+    name: "Rohith Garg",
+    credentials: "",
     role: "Managing Partner",
-    bio: "Fellow Chartered Accountant leading international business strategy, client partnerships and long-term practice relationships across UK, Ireland and global markets.",
+    bio: "Leads the organisation’s strategic direction and client relationships. Further profile details can be added once approved by the leadership team.",
     focusAreas: [
       "International practice partnerships",
       "Strategic growth & governance",
       "Cross-border client relations",
     ],
+    linkedInUrl: "https://www.linkedin.com/in/rohith-garg-288b095/",
+    photoPath: "/images/rohith-garg.webp",
     status: "pending-approval",
-    verificationNote:
-      "Public directories vary between 'Rohit' and 'Rohith'. Mockup lists 'FCA, FIPA' since 2004; press adds 'CPA' (CPA Ireland). Confirm exact approved bio, photo and LinkedIn URL.",
+    verificationNote: "Leadership profile supplied for publication; credentials and biography remain subject to management approval.",
   },
   {
     id: "geetika-garg",
     name: "Geetika Garg",
-    credentials: "FCA, CPA, MBA — [Confirm exact post-nominals]",
+    credentials: "",
     role: "Outsourcing Partner",
-    bio: "Fellow Chartered Accountant overseeing delivery operations, quality governance, workflow alignment and team readiness across international outsourcing engagements.",
+    bio: "Oversees the organisation’s delivery operations and coordination across client engagements. Further profile details can be added once approved by the leadership team.",
     focusAreas: [
       "Delivery operations & quality control",
       "European & international process alignment",
       "Team leadership & talent development",
     ],
+    linkedInUrl: "https://www.linkedin.com/in/geettika-gargg-272599184/",
+    photoPath: "/images/geetika-garg.webp",
     status: "pending-approval",
-    verificationNote:
-      "Mockup lists 'FCA, CPA' since 2007 and EU expansion since 2010; UK/press also cite 'MBA'. Confirm exact approved bio, photo and LinkedIn URL.",
+    verificationNote: "Leadership profile supplied for publication; credentials and biography remain subject to management approval.",
   },
 ];
 
@@ -145,7 +147,7 @@ export const HOME_FAQS: FAQItem[] = [
   {
     question: "How do you protect sensitive client financial data?",
     answer:
-      "Security is embedded across infrastructure, people and processes — including controlled access environments, least-privilege permissions, confidentiality agreements and documented audit trails. Current certification editions and security questionnaire responses are shared directly during due diligence.",
+      "Data protection expectations are agreed for each engagement, including confidentiality, permitted access, approved systems and handling of client information. Applicable processing responsibilities and supporting documentation can be discussed during due diligence.",
   },
   {
     question: "Which accounting and payroll platforms do you work with?",
@@ -165,7 +167,7 @@ export const HOME_FAQS: FAQItem[] = [
   {
     question: "Which international markets and time zones do you support?",
     answer:
-      "Axon serves relationships across the United Kingdom, Ireland, the United States, Canada, Australia and India. Overlap windows and handover schedules are tailored to each client's business hours during scoping.",
+      "Axon supports clients across the United Kingdom, Ireland, the United States, Canada, Australia, Europe and the Middle East. Overlap windows and handover schedules are tailored to each client's business hours during scoping.",
   },
 ];
 

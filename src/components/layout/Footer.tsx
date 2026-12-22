@@ -20,7 +20,7 @@ export function Footer() {
             <p className="mt-5 max-w-sm text-[14.5px] leading-relaxed text-slate-300">
               Global accounting, taxation, bookkeeping, payroll and back-office
               outsourcing partner serving practices and businesses across the UK,
-              Ireland, US, Canada, Australia and India.
+              Ireland, US, Canada, Australia, Europe and the Middle East.
             </p>
             <div className="mt-5 inline-flex items-center gap-2 rounded-[4px] border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs text-slate-300">
               <Shield className="h-3.5 w-3.5 text-axon-green" aria-hidden="true" />
@@ -110,7 +110,7 @@ export function Footer() {
                     Submit an enquiry
                   </Link>
                   <span className="mt-0.5 block text-xs text-slate-400">
-                    UK: {OFFICE_LOCATIONS[0].email} · IE: {OFFICE_LOCATIONS[1].email}
+                    Global: {SITE_CONFIG.contact.globalEmail}
                   </span>
                 </div>
               </li>

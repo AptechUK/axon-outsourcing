@@ -35,15 +35,15 @@ import { buildFaqSchema, buildPageMetadata } from "@/lib/seo";
 export const metadata = buildPageMetadata({
   title: "Global Accounting, Tax, Bookkeeping & Payroll Outsourcing",
   description:
-    "Axon Outsourcing partners with accounting practices, CPA & CA firms, SMEs and enterprises across the UK, Ireland, US, Canada, Australia and India.",
+    "Axon Outsourcing partners with accounting practices, CPA & CA firms, SMEs and enterprises across the UK, Ireland, US, Canada, Australia, Europe and the Middle East.",
   path: "/",
 });
 
 const TRUST_PILLARS = [
   {
     label: "International Markets",
-    value: "UK · IE · US · CA · AU · IN",
-    detail: "Global client coverage with India delivery operations",
+    value: "UK · IE · US · CA · AU · EU · ME",
+    detail: "International clients supported by India delivery operations",
   },
   {
     label: "White-Label Ready",
@@ -57,8 +57,8 @@ const TRUST_PILLARS = [
   },
   {
     label: "Governance First",
-    value: "Security-Controlled",
-    detail: "NDA-bound teams and documented access controls",
+    value: "Confidentiality First",
+    detail: "Agreed data-handling and client-access expectations",
   },
 ];
 
@@ -67,25 +67,25 @@ const SECURITY_CONTROLS = [
     icon: Lock,
     title: "Controlled Work Environments",
     description:
-      "Structured IT environments designed to restrict unmanaged storage and unauthorised data movement.",
+      "Agree approved working environments, tools and file-handling methods with each client before delivery begins.",
   },
   {
     icon: KeyRound,
     title: "Role-Based Access Control",
     description:
-      "Individual, least-privilege credentials tied to client-owned software subscriptions for immediate auditability.",
+      "Define named users and appropriate permissions for the client systems required by each engagement.",
   },
   {
     icon: FileCheck2,
     title: "NDA & Confidentiality Obligations",
     description:
-      "Formal non-disclosure and data-handling commitments embedded across staff onboarding and client engagements.",
+      "Document confidentiality, permitted use and data-handling expectations for each client engagement.",
   },
   {
     icon: MonitorCheck,
     title: "Documented Quality Reviews",
     description:
-      "Multi-step checklists, exception logging and internal review sign-off prior to client handover.",
+      "Use agreed checklists, query logs and review stages to support consistent client handovers.",
   },
 ];
 
@@ -149,8 +149,8 @@ export default function HomePage() {
               </p>
               <p className="text-[15.5px] leading-[1.75] text-body">
                 With established relationships spanning the United Kingdom,
-                Ireland, the United States, Canada, Australia and India, our
-                teams work inside your existing cloud and desktop software as a
+                Ireland, the United States, Canada, Australia, Europe and the
+                Middle East, our teams work inside your existing cloud and desktop software as a
                 dependable, white-label extension of your organisation.
               </p>
 

@@ -25,37 +25,37 @@ const SECURITY_PILLARS = [
     icon: Lock,
     title: "Data Confidentiality & NDAs",
     description:
-      "Formal non-disclosure obligations bind staff and client engagements prior to any file access. Clear white-label boundaries prevent unauthorised client contact or disclosure.",
+      "Confidentiality expectations and non-disclosure terms should be documented for each engagement. White-label working arrangements and clear communication boundaries help protect client and end-customer information.",
   },
   {
     icon: KeyRound,
     title: "Access Management",
     description:
-      "Role-based, least-privilege permissions inside client-owned software subscriptions ensure individual accountability and rapid access revocation when roles change.",
+      "Client access should be agreed with the client, limited to the systems and information needed for the assigned work, and reviewed when responsibilities change. Access provisioning and removal arrangements are defined during onboarding.",
   },
   {
     icon: Server,
     title: "Controlled Infrastructure",
     description:
-      "Delivery workflows operate inside managed, restricted environments with network safeguards designed to protect sensitive financial and payroll records.",
+      "The appropriate working environment, approved devices, file-transfer methods and storage restrictions should be agreed before delivery begins. Teams should use only the access routes and tools authorised for the engagement.",
   },
   {
     icon: MonitorCheck,
     title: "Quality Assurance Layers",
     description:
-      "Structured checklists, variance checks and internal review sign-offs reduce rework and ensure deliverables arrive consistent and audit-ready.",
+      "Agreed checklists, review stages, query logs and handover procedures help maintain consistency. The precise review steps are tailored to the service scope and client requirements.",
   },
   {
     icon: UserCheck,
     title: "People & Operational Discipline",
     description:
-      "Dedicated onboarding covers confidentiality responsibilities, documented escalation paths and routine security awareness expectations.",
+      "Engagement onboarding should clarify confidentiality responsibilities, acceptable handling of client information, escalation contacts and the process for reporting a suspected data incident.",
   },
   {
     icon: FileCheck2,
     title: "Traceability & Audit Readiness",
     description:
-      "Working papers, query logs and completion checklists preserve clear visibility into who completed work, what was verified and which items remain open.",
+      "Working papers, query logs and completion records can provide a clear handover trail for the work performed, checks completed and outstanding questions, in line with the agreed workflow.",
   },
 ];
 
@@ -84,7 +84,7 @@ export default function SecurityCompliancePage() {
           <SectionHeading
             eyebrow="Operational Controls"
             title="Six pillars of our governance framework."
-            description="Detailed IT security questionnaire responses and contractual data-processing documentation are provided directly during client due diligence."
+            description="Data protection responsibilities are defined by applicable law and the engagement agreement. During due diligence, clients can discuss processing roles, data categories, retention, access, international transfers and incident-notification expectations."
           />
 
           <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -107,6 +107,30 @@ export default function SecurityCompliancePage() {
                 </div>
               );
             })}
+          </div>
+        </Container>
+      </section>
+
+      <section className="border-t border-line bg-white py-16 sm:py-20">
+        <Container>
+          <SectionHeading
+            eyebrow="Data Protection & GDPR"
+            title="A considered approach to personal and financial information."
+            description="UK GDPR and EU GDPR obligations depend on the parties, processing activities and jurisdictions involved. Axon works with clients to clarify the applicable responsibilities before personal data is handled."
+          />
+          <div className="mt-8 grid gap-6 md:grid-cols-3">
+            <div className="rounded-[6px] border border-line bg-surface p-6">
+              <h2 className="font-display text-base font-bold text-navy-900">Purpose and minimisation</h2>
+              <p className="mt-2 text-sm leading-relaxed text-body">Define the purpose and scope of processing, and provide only the information needed to complete the agreed services.</p>
+            </div>
+            <div className="rounded-[6px] border border-line bg-surface p-6">
+              <h2 className="font-display text-base font-bold text-navy-900">Confidential handling</h2>
+              <p className="mt-2 text-sm leading-relaxed text-body">Agree confidentiality, retention, permitted use and secure transfer expectations as part of the engagement and data-processing documentation.</p>
+            </div>
+            <div className="rounded-[6px] border border-line bg-surface p-6">
+              <h2 className="font-display text-base font-bold text-navy-900">Secure client access</h2>
+              <p className="mt-2 text-sm leading-relaxed text-body">Agree named users, required permissions, approved systems and access-change procedures with the client before work begins.</p>
+            </div>
           </div>
         </Container>
       </section>

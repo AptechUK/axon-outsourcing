@@ -16,7 +16,7 @@ const CAREER_PILLARS = [
     icon: Globe2,
     title: "International Accounting Exposure",
     description:
-      "Work alongside practices and finance teams serving the United Kingdom, Ireland, North America, Australia and India.",
+      "Work alongside practices and finance teams serving the United Kingdom, Ireland, North America, Australia, Europe and the Middle East.",
   },
   {
     icon: BookOpen,

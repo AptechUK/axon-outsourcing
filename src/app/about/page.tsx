@@ -1,4 +1,5 @@
-import { Globe2, MapPin, ShieldCheck, UserRound } from "lucide-react";
+import Image from "next/image";
+import { Globe2, MapPin, ShieldCheck, UserRound, Linkedin } from "lucide-react";
 import { Container, JsonLd, SectionHeading } from "@/components/ui/primitives";
 import { PageHeader } from "@/components/sections/PageHeader";
 import { CtaBand } from "@/components/sections/CtaBand";
@@ -9,7 +10,7 @@ import { buildBreadcrumbSchema, buildPageMetadata } from "@/lib/seo";
 export const metadata = buildPageMetadata({
   title: "About Us",
   description:
-    "Learn about Axon Outsourcing's mission, qualified leadership, international presence and India-based accounting delivery operations.",
+    "Learn about Axon Outsourcing's mission, qualified leadership, international client markets and India-based accounting delivery operations.",
   path: "/about",
 });
 
@@ -118,7 +119,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Leadership"
             title="Senior stewardship and accountability."
-            description="Approved studio portraits, exact spellings, post-nominals and wider management team profiles are tracked in CONTENT_VERIFICATION.md prior to production launch."
+            description="Meet the people providing leadership and direction across Axon Outsourcing."
           />
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {LEADERSHIP_PROFILES.map((leader) => (
@@ -127,8 +128,14 @@ export default function AboutPage() {
                 className="rounded-[8px] border border-line bg-surface-warm p-7"
               >
                 <div className="flex items-center gap-4">
-                  <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-line-strong bg-white text-axon-blue">
-                    <UserRound className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
+                  <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border border-line-strong bg-white">
+                    {leader.photoPath ? (
+                      <Image src={leader.photoPath} alt={`${leader.name} — ${leader.role}`} fill sizes="80px" className="object-cover" />
+                    ) : (
+                      <div className="flex h-full w-full items-center justify-center text-axon-blue">
+                        <UserRound className="h-7 w-7" strokeWidth={1.6} aria-hidden="true" />
+                      </div>
+                    )}
                   </div>
                   <div>
                     <h3 className="font-display text-xl font-bold text-navy-900">
@@ -137,12 +144,18 @@ export default function AboutPage() {
                     <p className="text-sm font-semibold text-axon-blue">
                       {leader.role}
                     </p>
-                    <p className="text-xs text-muted">{leader.credentials}</p>
+                    {leader.credentials ? <p className="text-xs text-muted">{leader.credentials}</p> : null}
                   </div>
                 </div>
                 <p className="mt-5 text-[14.5px] leading-relaxed text-body">
                   {leader.bio}
                 </p>
+                {leader.linkedInUrl ? (
+                  <a href={leader.linkedInUrl} target="_blank" rel="noopener noreferrer" aria-label={`${leader.name} on LinkedIn`} className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-axon-blue transition-colors hover:text-axon-green-dark">
+                    <Linkedin className="h-4 w-4" aria-hidden="true" />
+                    LinkedIn profile
+                  </a>
+                ) : null}
                 <div className="mt-5 border-t border-line pt-4">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-muted">
                     Leadership Focus
@@ -169,7 +182,7 @@ export default function AboutPage() {
         <Container>
           <SectionHeading
             eyebrow="Global Presence"
-            title="International client markets backed by structured India delivery."
+            title="International client markets backed by structured India delivery operations."
             description="All office street addresses and regional telephone numbers below are flagged for final management confirmation in CONTENT_VERIFICATION.md."
           />
 
