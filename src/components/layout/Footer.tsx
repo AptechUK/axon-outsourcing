@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Globe2, Mail, MapPin, Shield } from "lucide-react";
-import { FOOTER_NAV, OFFICE_LOCATIONS, SITE_CONFIG } from "@/data/site-config";
+import { FOOTER_NAV, SITE_CONFIG } from "@/data/site-config";
 import { AxonLogo } from "./AxonLogo";
 import { Container } from "@/components/ui/primitives";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
@@ -16,7 +16,7 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand column */}
           <div className="lg:col-span-4">
-            <AxonLogo tone="dark" />
+            <AxonLogo tone="dark" size="footer" />
             <p className="mt-5 max-w-sm text-[14.5px] leading-relaxed text-slate-300">
               Global accounting, taxation, bookkeeping, payroll and back-office
               outsourcing partner serving practices and businesses across the UK,

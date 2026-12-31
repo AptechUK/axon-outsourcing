@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -6,17 +5,16 @@ import {
   FileCheck2,
   Globe2,
   KeyRound,
-  Linkedin,
   Lock,
   MonitorCheck,
   ShieldCheck,
-  UserRound,
 } from "lucide-react";
 import { Container, JsonLd, SectionHeading } from "@/components/ui/primitives";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { ServiceIcon } from "@/components/ui/ServiceIcon";
 import { Accordion } from "@/components/ui/Accordion";
 import { HomeHero } from "@/components/sections/HomeHero";
+import { LeadershipCard } from "@/components/sections/LeadershipCard";
 import { CtaBand } from "@/components/sections/CtaBand";
 import { SERVICES } from "@/data/services";
 import { SEGMENTS } from "@/data/segments";
@@ -496,66 +494,9 @@ export default function HomePage() {
             description="Direct senior accountability supporting long-term client relationships and delivery standards."
           />
 
-          <div className="mx-auto mt-12 grid max-w-4xl gap-6 md:grid-cols-2">
+          <div className="mx-auto mt-12 grid max-w-[1180px] gap-8 lg:grid-cols-2">
             {LEADERSHIP_PROFILES.map((leader) => (
-              <article
-                key={leader.id}
-                className="flex flex-col rounded-[6px] border border-line bg-surface-warm p-7"
-              >
-                <div className="flex items-center gap-4">
-                  <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full border border-line-strong bg-white">
-                    {leader.photoPath ? (
-                      <Image
-                        src={leader.photoPath}
-                        alt={`${leader.name} — ${leader.role}`}
-                        fill
-                        sizes="80px"
-                        className="object-cover"
-                      />
-                    ) : (
-                      <div className="flex h-full w-full items-center justify-center text-axon-blue" aria-hidden="true">
-                        <UserRound className="h-7 w-7" strokeWidth={1.6} />
-                      </div>
-                    )}
-                  </div>
-                  <div>
-                    <h3 className="font-display text-lg font-bold text-navy-900">
-                      {leader.name}
-                    </h3>
-                    <p className="text-[13px] font-semibold text-axon-blue">
-                      {leader.role}
-                    </p>
-                    {leader.credentials ? (
-                      <p className="text-xs text-muted">{leader.credentials}</p>
-                    ) : null}
-                  </div>
-                </div>
-                <p className="mt-5 text-[14.5px] leading-relaxed text-body">
-                  {leader.bio}
-                </p>
-                {leader.linkedInUrl ? (
-                  <a
-                    href={leader.linkedInUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${leader.name} on LinkedIn`}
-                    className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-axon-blue transition-colors hover:text-axon-green-dark"
-                  >
-                    <Linkedin className="h-4 w-4" aria-hidden="true" />
-                    LinkedIn profile
-                  </a>
-                ) : null}
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {leader.focusAreas.map((area) => (
-                    <li
-                      key={area}
-                      className="rounded-[3px] border border-line bg-white px-2.5 py-1 text-[12px] text-muted"
-                    >
-                      {area}
-                    </li>
-                  ))}
-                </ul>
-              </article>
+              <LeadershipCard key={leader.id} leader={leader} variant="home" />
             ))}
           </div>
 

@@ -65,11 +65,11 @@ export function Header() {
       {/* Subtle 3px official Axon brand stripe */}
       <div className="axon-accent-bar h-[3px] w-full" aria-hidden="true" />
 
-      <div className="mx-auto flex h-[76px] max-w-[1240px] items-center justify-between gap-4 px-5 sm:px-8">
-        <AxonLogo tone="light" priority />
+      <div className="mx-auto flex h-[82px] max-w-[1320px] items-center justify-between gap-3 px-4 sm:h-[90px] sm:px-6 lg:h-[96px] lg:gap-5 xl:px-8">
+        <AxonLogo tone="light" size="header" priority />
 
         {/* Desktop navigation */}
-        <nav aria-label="Primary navigation" className="hidden items-center gap-1 lg:flex">
+        <nav aria-label="Primary navigation" className="hidden items-center gap-0.5 xl:flex xl:gap-1">
           {MAIN_NAV.map((item) => {
             const active = isActive(item.href);
             if (item.children && item.children.length > 0) {
@@ -88,7 +88,7 @@ export function Header() {
                     aria-haspopup="true"
                     onClick={() => setOpenDropdown(isOpen ? null : item.label)}
                     className={cn(
-                      "inline-flex items-center gap-1 rounded-[4px] px-3 py-2 text-[13.5px] font-medium transition-colors",
+                      "inline-flex items-center gap-1 whitespace-nowrap rounded-[4px] px-2 py-2 text-[13px] font-medium transition-colors xl:px-3 xl:text-[13.5px]",
                       active
                         ? "text-axon-blue"
                         : "text-navy-900/85 hover:text-axon-blue"
@@ -163,7 +163,7 @@ export function Header() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "rounded-[4px] px-3 py-2 text-[13.5px] font-medium transition-colors",
+                  "whitespace-nowrap rounded-[4px] px-2 py-2 text-[13px] font-medium transition-colors xl:px-3 xl:text-[13.5px]",
                   active
                     ? "text-axon-blue"
                     : "text-navy-900/85 hover:text-axon-blue"
@@ -175,15 +175,17 @@ export function Header() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
-          <ButtonLink
-            href="/contact"
-            variant="primary"
-            size="sm"
-            className="hidden sm:inline-flex"
-          >
-            Discuss Your Requirements
-          </ButtonLink>
+        <div className="flex shrink-0 items-center gap-3">
+          <div className="hidden sm:block">
+            <ButtonLink
+              href="/contact"
+              variant="primary"
+              size="sm"
+              className="whitespace-nowrap px-4 text-[13px]"
+            >
+              Discuss Your Requirements
+            </ButtonLink>
+          </div>
 
           <button
             type="button"
@@ -191,7 +193,7 @@ export function Header() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav-drawer"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-line text-navy-900 transition-colors hover:bg-surface lg:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-[4px] border border-line text-navy-900 transition-colors hover:bg-surface xl:hidden"
           >
             {mobileOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -203,7 +205,7 @@ export function Header() {
         <nav
           id="mobile-nav-drawer"
           aria-label="Mobile navigation"
-          className="max-h-[calc(100vh-80px)] overflow-y-auto border-t border-line bg-white px-5 pb-6 pt-3 lg:hidden"
+          className="max-h-[calc(100vh-88px)] overflow-y-auto border-t border-line bg-white px-5 pb-6 pt-3 xl:hidden"
         >
           <ul className="divide-y divide-line">
             {MAIN_NAV.map((item) => {

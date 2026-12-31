@@ -94,27 +94,40 @@ export function HomeHero() {
                       Cross-Border Practice &amp; Finance Support
                     </p>
                   </div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full border border-axon-green/40 bg-axon-green/15 px-2.5 py-1 text-[11px] font-semibold text-emerald-200">
-                    <span className="h-1.5 w-1.5 rounded-full bg-axon-green" aria-hidden="true" />
-                    6 Markets
+                  <span className="inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-axon-green/40 bg-axon-green/15 px-3 py-1 text-[11px] font-semibold text-emerald-200">
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-axon-green" aria-hidden="true" />
+                    {MARKETS_OVERVIEW.length} Markets
                   </span>
                 </div>
 
                 {/* Connected corridor visual */}
                 <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
-                  {MARKETS_OVERVIEW.map((market) => (
-                    <div
-                      key={market.code}
-                      className="rounded-[6px] border border-white/10 bg-navy-900/75 px-3 py-3"
-                    >
-                      <span className="block font-display text-sm font-bold text-white">
-                        {market.code}
-                      </span>
-                      <span className="mt-0.5 block text-[11.5px] leading-snug text-slate-300">
-                        {market.name}
-                      </span>
-                    </div>
-                  ))}
+                  {MARKETS_OVERVIEW.map((market, idx) => {
+                    const isLastSingle =
+                      MARKETS_OVERVIEW.length % 3 === 1 &&
+                      idx === MARKETS_OVERVIEW.length - 1;
+                    return (
+                      <div
+                        key={market.code}
+                        className={`rounded-[6px] border border-white/10 bg-navy-900/75 px-3 py-3 ${
+                          isLastSingle
+                            ? "col-span-2 flex items-center justify-between gap-3 sm:col-span-3"
+                            : ""
+                        }`}
+                      >
+                        <span className="block font-display text-sm font-bold text-white">
+                          {market.code}
+                        </span>
+                        <span
+                          className={`block text-[11.5px] leading-snug text-slate-300 ${
+                            isLastSingle ? "text-right" : "mt-0.5"
+                          }`}
+                        >
+                          {market.name}
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
 
                 {/* Engagement modes */}
