@@ -94,6 +94,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     ],
     linkedInUrl: "https://www.linkedin.com/in/rohith-garg-288b095/",
     photoPath: "/images/rohith-garg.webp",
+    photoPosition: "50% 15%",
     status: "pending-approval",
     verificationNote: "Portrait and LinkedIn profile URL supplied. No unprovided credentials are displayed; role and biography wording should be checked by the organisation."
   },
@@ -110,6 +111,7 @@ export const LEADERSHIP_PROFILES: LeaderProfile[] = [
     ],
     linkedInUrl: "https://www.linkedin.com/in/geettika-gargg-272599184/",
     photoPath: "/images/geetika-garg.webp",
+    photoPosition: "50% 15%",
     status: "pending-approval",
     verificationNote: "Portrait and LinkedIn profile URL supplied. No unprovided credentials are displayed; role and biography wording should be checked by the organisation."
   },

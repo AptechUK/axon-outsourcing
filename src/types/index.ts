@@ -99,6 +99,7 @@ export interface LeaderProfile {
   focusAreas: string[];
   linkedInUrl?: string;
   photoPath?: string;
+  photoPosition?: string;
   status: VerificationStatus;
   verificationNote: string;
 }

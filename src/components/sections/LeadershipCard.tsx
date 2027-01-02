@@ -30,15 +30,16 @@ export function LeadershipCard({
         variant === "about" ? "shadow-[0_10px_28px_-22px_rgba(11,26,46,0.16)]" : ""
       }`}
     >
-      {/* Portrait panel — pure, unaltered approved photograph in a balanced portrait frame */}
-      <div className="relative aspect-[4/5] w-full shrink-0 overflow-hidden bg-navy-950 sm:aspect-auto sm:w-[240px] lg:w-[252px]">
+      {/* Portrait panel — pure, unaltered approved photograph in a balanced 4:5 portrait frame */}
+      <div className="relative aspect-[4/5] w-full shrink-0 overflow-hidden bg-navy-950 sm:aspect-auto sm:w-[256px] lg:w-[272px]">
         {leader.photoPath ? (
           <Image
             src={leader.photoPath}
             alt={`Portrait of ${leader.name}, ${leader.role} at Axon Outsourcing`}
             fill
-            sizes="(max-width: 640px) 100vw, 252px"
-            className="object-cover object-[50%_15%]"
+            sizes="(max-width: 640px) 100vw, 272px"
+            style={{ objectPosition: leader.photoPosition ?? "50% 15%" }}
+            className="object-cover"
           />
         ) : (
           <div

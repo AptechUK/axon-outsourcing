@@ -7,9 +7,11 @@ This folder separates **editorial architectural visuals** (used as atmospheric, 
 - `editorial-operations.png` — Minimalist executive conference table editorial visual (operations / advisory tone; does **not** depict named staff).
 - `editorial-security.png` — Architectural dark navy & glass security governance motif (Security & Compliance section).
 
+## Approved Leadership Portraits (Installed)
+- `rohith-garg.webp` — Approved updated portrait of Rohith Garg (Belfast Telegraph × HireIQ Accountancy Awards).
+- `geetika-garg.webp` — Approved updated portrait of Geetika Garg.
+
 ## Pending Genuine Company Photography (replace before launch)
-- `leadership/rohit-garg.jpg` — Approved high-resolution studio portrait (4:5 or 1:1).
-- `leadership/geetika-garg.jpg` — Approved high-resolution studio portrait (4:5 or 1:1).
 - `offices/london-office.jpg` — Approved London office exterior or interior.
 - `offices/dublin-office.jpg` — Approved Ireland office exterior or interior.
 - `offices/delhi-delivery-centre.jpg` — Approved New Delhi delivery centre workspace.
